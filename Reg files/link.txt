@@ -3,16 +3,3 @@ https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/i
 https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2026/january/ps126app18.xlsx
 
 https://www.bankofengland.co.uk/prudential-regulation/publication/2013/market-risk-ss
-
-Under market risk framework - standardised approach(ASA), when deriving SBM capital charge, should the high/low/medium correlation scenario applied at capital of risk class level (eg: IR, FX, EQ) or at aggregated/total capital level ?
-
-1. clear box after link entered
-2. same for verdict
-3. if new resource is provided, what should be the next? can RAG only process the new part and let agents learn
-4. frtb.pdf?
-
-
-publish
-
-codex?
-
