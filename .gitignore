@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+
+# Uploaded documents (user data, not for version control)
+uploads/
+
+# Generated outputs
+summaries/
+knowledge_base.md
+
+# ChromaDB vector index (rebuilt from uploads)
+chroma_db/
+*.chroma
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

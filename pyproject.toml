@@ -1,0 +1,12 @@
+[project]
+name = "regInterp"
+version = "0.1.0"
+description = "CrewAI regulatory interpretation project"
+requires-python = ">=3.9"
+dependencies = [
+    "crewai[anthropic]",
+    "python-dotenv",
+]
+
+[tool.uv]
+manage-self = false

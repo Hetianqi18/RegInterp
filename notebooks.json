@@ -1,0 +1,32 @@
+{
+  "ac9b613b": {
+    "name": "FRTB B3.1",
+    "sources": [
+      {
+        "label": "B3.1 Final Rulebook.pdf",
+        "path": "./notebook_files\\ac9b613b\\B3.1 Final Rulebook.pdf",
+        "type": "file"
+      },
+      {
+        "label": "ss1313-january-2026-interim-update.pdf",
+        "path": "./notebook_files\\ac9b613b\\ss1313-january-2026-interim-update.pdf",
+        "type": "file"
+      },
+      {
+        "label": "ss1313-january-2026-update.pdf",
+        "path": "./notebook_files\\ac9b613b\\ss1313-january-2026-update.pdf",
+        "type": "file"
+      },
+      {
+        "label": "Technical Standards.pdf",
+        "path": "./notebook_files\\ac9b613b\\Technical Standards.pdf",
+        "type": "file"
+      },
+      {
+        "label": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/implementation-of-the-basel-3-1-final-rules-policy-statement",
+        "path": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/implementation-of-the-basel-3-1-final-rules-policy-statement",
+        "type": "url"
+      }
+    ]
+  }
+}
